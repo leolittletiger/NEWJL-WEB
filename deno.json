@@ -1,0 +1,55 @@
+{
+  "name": "li-dongao-resume",
+  "version": "1.0.0",
+  "description": "李东澳个人简历网站 - 现代化响应式设计，毛玻璃效果和AI聊天助手",
+  "main": "main.ts",
+  "scripts": {
+    "start": "deno run --allow-net --allow-read main.ts",
+    "dev": "deno run --allow-net --allow-read --watch main.ts",
+    "deploy": "deployctl deploy --project=li-dongao-resume --entrypoint=main.ts"
+  },
+  "keywords": [
+    "resume",
+    "portfolio",
+    "deno",
+    "typescript",
+    "responsive",
+    "glassmorphism",
+    "ai-chatbot"
+  ],
+  "author": {
+    "name": "李东澳",
+    "email": "17192413622@163.com",
+    "url": "https://github.com/Lihu-PR"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lihu-PR/li-dongao-resume.git"
+  },
+  "engines": {
+    "deno": ">=1.28.0"
+  },
+  "imports": {
+    "std/": "https://deno.land/std@0.168.0/",
+    "deploy": "https://deno.land/x/deploy@0.6.0/"
+  },
+  "tasks": {
+    "build": "echo 'No build step required for static site'",
+    "test": "echo 'No tests configured'",
+    "lint": "deno lint",
+    "fmt": "deno fmt"
+  },
+  "fmt": {
+    "useTabs": false,
+    "lineWidth": 80,
+    "indentWidth": 2,
+    "semiColons": true,
+    "singleQuote": false,
+    "proseWrap": "preserve"
+  },
+  "lint": {
+    "include": ["main.ts"],
+    "exclude": ["node_modules/"]
+  }
+}
